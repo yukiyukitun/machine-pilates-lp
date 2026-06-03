@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>透 - TOU - 和モダンマシンピラティススタジオ | 初回体験レッスン受付中</title>
+    <meta name="description" content="京都の伝統美と現代ピラティスが融合した、透き通るような心身へ整えるマシンピラティススタジオ「透 - TOU -」。完全個室のマンツーマンレッスンで姿勢改善やインナーマッスルを強化。初回体験レッスン受付中。" />
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="透 - TOU - 和モダンマシンピラティススタジオ" />
+    <meta property="og:description" content="京都の伝統美と現代ピラティスが融合した、透き通るような心身へ整えるマシンピラティススタジオ「透 - TOU -」。初回体験レッスン受付中。" />
+    <meta property="og:image" content="/images/pilates_hero.png" />
+    <meta property="og:type" content="website" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500;600&family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- GSAP + ScrollTrigger (for advanced scroll animations) -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <!-- Lenis (for luxury smooth scrolling) -->
+    <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  </head>
+  <body id="root">
+    <!-- Overlay for Mobile Navigation -->
+    <div class="c-overlay" id="js-overlay"></div>
+
+    <!-- Header (IMAYO style) -->
+    <div class="l-header f-s" id="js-header">
+      <div class="l-header__bg"></div>
+      <div class="l-header__main c-menu">
+        <header>
+          <a href="#" class="c-logo">
+            <span class="c-logo__en">TOU</span>
+            <span class="c-logo__ja">透</span>
+          </a>
+        </header>
+        <ul class="l-header__menu">
+          <li><a href="#about" data-nav="about">ABOUT</a></li>
+          <li><a href="#features" data-nav="features">FEATURES</a></li>
+          <li><a href="#flow" data-nav="flow">FLOW</a></li>
+          <li><a href="#price" data-nav="price">PRICE</a></li>
+          <li><a href="#faq" data-nav="faq">FAQ</a></li>
+          <li><a href="#contact" data-nav="contact">RESERVE</a></li>
+        </ul>
+        <div class="l-header__options">
+          <div class="c-lang"></div>
+          <button class="l-header__toggle js-header__toggle" id="js-toggle-menu">
+            <div>Menu</div>
+            <div class="dot"></div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Navigation Overlay Panel (Full Screen) -->
+      <nav class="l-header__navigation js-header__navigation" id="js-nav">
+        <div class="c-navigation">
+          <ul class="c-navigation__brands js-iv mask-img">
+            <li>
+              <a href="#contact" class="js-nav-link">
+                <div class="js-bg-img" data-d1x="/images/pilates_hero.png"></div>
+                <span class="logo-text">TRIAL LESSON</span>
+              </a>
+            </li>
+            <li>
+              <a href="#features" class="js-nav-link">
+                <div class="js-bg-img" data-d1x="/images/pilates_instructor.png"></div>
+                <span class="logo-text">STUDIO FEATURES</span>
+              </a>
+            </li>
+            <li>
+              <a href="#about" class="js-nav-link">
+                <div class="js-bg-img" data-d1x="/images/pilates_studio.png"></div>
+                <span class="logo-text">OUR CONCEPT</span>
+              </a>
+            </li>
+          </ul>
+          <div class="c-navigation__menus f-display">
+            <ul class="c-navigation__main-menu f-l">
+              <li><a href="#" class="js-nav-link u-animup-holder"><div class="u-animup-in">ホーム</div></a></li>
+              <li><a href="#about" class="js-nav-link u-animup-holder"><div class="u-animup-in">透について</div></a></li>
+              <li><a href="#features" class="js-nav-link u-animup-holder"><div class="u-animup-in">特徴と理由</div></a></li>
+              <li><a href="#flow" class="js-nav-link u-animup-holder"><div class="u-animup-in">体験の流れ</div></a></li>
+              <li><a href="#price" class="js-nav-link u-animup-holder"><div class="u-animup-in">体験プラン料金</div></a></li>
+              <li><a href="#faq" class="js-nav-link u-animup-holder"><div class="u-animup-in">よくある質問</div></a></li>
+              <li><a href="#contact" class="js-nav-link u-animup-holder"><div class="u-animup-in">体験予約・相談</div></a></li>
+            </ul>
+            <div class="c-navigation__sub-menu">
+              <ul class="f-xs privacy">
+                <li><a href="#" class="u-animup-holder"><div class="u-animup-in">プライバシーポリシー</div></a></li>
+                <li><a href="#" class="u-animup-holder"><div class="u-animup-in">利用規約</div></a></li>
+              </ul>
+              <ul class="u-flex f-ml">
+                <li>
+                  <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                      <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://line.me" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                      <path d="M24 10.304c0-5.369-5.383-9.738-12-9.738S0 4.935 0 10.304c0 4.814 4.269 8.843 10.025 9.585.39.084.92.258 1.054.593.123.307.08.788-.04 1.13l-.478 2.868c-.144.869.664 1.433 1.348.955 1.5-1.05 7.925-4.664 10.822-7.838C23.167 15.656 24 13.111 24 10.304z"/>
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Main Content wrapper -->
+    <div data-xhr="wrapper">
+      <div class="l-local" data-xhr="container" data-xhr-namespace="home">
+        <main class="l-main">
+          
+          <!-- Hero Section (c-hero) -->
+          <section class="c-hero">
+            <div class="c-hero__image c-slidshow hide-tb">
+              <div class="js-plximg">
+                <div class="c-slidshow__slide"><div class="js-bg-img js-bg-img-preload mask-img" data-d1x="/images/pilates_hero.png"></div></div>
+                <div class="c-slidshow__slide"><div class="js-bg-img" data-d1x="/images/pilates_instructor.png"></div></div>
+                <div class="c-slidshow__slide"><div class="js-bg-img" data-d1x="/images/pilates_studio.png"></div></div>
+              </div>
+            </div>
+            <div class="c-hero__image c-slidshow show-tb">
+              <div class="js-plximg">
+                <div class="c-slidshow__slide"><div class="js-bg-img js-bg-img-preload mask-img" data-d1x="/images/pilates_hero.png"></div></div>
+                <div class="c-slidshow__slide"><div class="js-bg-img" data-d1x="/images/pilates_instructor.png"></div></div>
+                <div class="c-slidshow__slide"><div class="js-bg-img" data-d1x="/images/pilates_studio.png"></div></div>
+              </div>
+            </div>
+            
+            <!-- Hero Deco Text (monaka style) -->
+            <div class="c-hero__deco js-fade-in" aria-hidden="true">
+              <span class="c-hero__deco-line"><span class="c-hero__deco-dot"></span>Available for Trial Lesson</span>
+            </div>
+
+            <!-- Typography Content Wrapper -->
+            <div class="c-hero__content">
+              <div class="c-hero__title-wrap">
+                <h1 class="c-hero__title f-display">
+                  <div class="c-hero__title-line"><span>Your Mind,</span></div>
+                  <div class="c-hero__title-line"><span><em>Carefully</em></span></div>
+                  <div class="c-hero__title-line"><span>Refined.</span></div>
+                </h1>
+                <p class="c-hero__subtitle-ja js-fade-in">透き通る、心と身体へ。</p>
+                <p class="c-hero__subtitle-en js-fade-in">TOU MACHINE PILATES STUDIO</p>
+              </div>
+            </div>
+
+            <a href="#about" class="c-hero__scroll-hint js-fade-in">Scroll ↓</a>
+          </section>
+
+          <!-- About Section (p-home-about) -->
+          <section class="p-home-about" id="about">
+            <div class="section-meta js-iv">
+              <div class="section-label-stack">
+                <span class="section-label">ABOUT</span>
+                <small class="ja">透について</small>
+              </div>
+              <span class="section-num">001</span>
+            </div>
+
+            <div class="p-home-about__in">
+              <div class="p-home-about__fig js-plximg">
+                <div class="p-home-about__img img1">
+                  <div class="js-bg-img js-bg-img-preload mask-img" data-d1x="/images/pilates_studio.png"></div>
+                </div>
+                <div class="p-home-about__img img2">
+                  <div class="js-bg-img js-bg-img-preload mask-img" data-d1x="/images/pilates_instructor.png"></div>
+                </div>
+              </div>
+              <div class="p-home-about__contents">
+                <h2 class="p-home-about__title f-display">
+                  Find your inner <em>harmony</em> in tatami serenity.
+                </h2>
+                <p class="p-home-about__subtitle-ja">和の静寂の中で、自分と響きあう。</p>
+                <div class="p-home-about__rule"></div>
+                <p class="js-iv u-fade">透 - TOU - は、凛とした和の静寂と、現代ピラティスが調和する特別な空間です。畳の清らかな香りと美しい光が差し込む完全プライベート空間で、身体の微細なアライメントに意識を向け、呼吸を研ぎ澄ます。あなた本来の美しさと、インナーマッスルを整え、澄んだ水のように軽やかでブレない心身を育みます。</p>
+                <div class="p-home-about__button js-iv u-fade">
+                  <a href="#contact" class="c-button">
+                    <div class="c-button__text">体験予約はこちら</div>
+                    <div class="c-button__icon">
+                      <svg class="i1" viewbox="0 0 12 12"><use xlink:href="#arrow" width="12" height="12" /></svg>
+                      <svg class="i2" viewbox="0 0 12 12"><use xlink:href="#arrow" width="12" height="12" /></svg>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Before After Section (p-home-comparison) -->
+          <section class="p-home-comparison" id="comparison">
+            <div class="section-meta js-iv">
+              <div class="section-label-stack">
+                <span class="section-label">BEFORE & AFTER</span>
+                <small class="ja">姿勢の歪みとアライメント変化</small>
+              </div>
+              <span class="section-num">002</span>
+            </div>
+
+            <div class="p-home-comparison__in">
+              <div class="p-home-comparison__grid">
+                <!-- Left: Interactive Drag Comparison Slider -->
+                <div class="c-comparison js-iv">
+                  <div class="c-comparison__slider">
+                    <!-- After Image (Background) -->
+                    <div class="c-comparison__img c-comparison__img--after">
+                      <div class="c-comparison__image-wrap">
+                        <img src="/images/posture_check.png" alt="After: 美しく整った姿勢">
+                      </div>
+                      <!-- Golden Alignment Overlay -->
+                      <svg class="c-comparison__line c-comparison__line--after" viewBox="0 0 100 100" preserveAspectRatio="none">
+                        <!-- Straight Golden vertical line -->
+                        <line x1="51" y1="5" x2="51" y2="95" stroke="var(--accent-gold)" stroke-width="1" stroke-dasharray="3 3" />
+                        <!-- Golden Dots: Ear, Shoulder, Hip, Ankle aligned -->
+                        <circle cx="51" cy="14" r="1.8" fill="var(--accent-gold)" />
+                        <circle cx="51" cy="27" r="1.8" fill="var(--accent-gold)" />
+                        <circle cx="51" cy="51" r="1.8" fill="var(--accent-gold)" />
+                        <circle cx="51" cy="88" r="1.8" fill="var(--accent-gold)" />
+                      </svg>
+                      <span class="c-comparison__label c-comparison__label--after">AFTER</span>
+                    </div>
+
+                    <!-- Before Image (Overlay with clip-path) -->
+                    <div class="c-comparison__img c-comparison__img--before" id="js-comparison-before">
+                      <div class="c-comparison__image-wrap">
+                        <img src="/images/posture_check.png" alt="Before: 歪みのある姿勢">
+                      </div>
+                      <!-- Red Distorted Axis Overlay -->
+                      <svg class="c-comparison__line c-comparison__line--before" viewBox="0 0 100 100" preserveAspectRatio="none">
+                        <!-- Curved red line for hunched back -->
+                        <path d="M51 14 Q44 27 51 51 T48 88" fill="none" stroke="#e56d6d" stroke-width="1" stroke-dasharray="3 3" />
+                        <!-- Misaligned red dots -->
+                        <circle cx="47" cy="14" r="1.8" fill="#e56d6d" />
+                        <circle cx="45" cy="27" r="1.8" fill="#e56d6d" />
+                        <circle cx="51" cy="51" r="1.8" fill="#e56d6d" />
+                        <circle cx="48" cy="88" r="1.8" fill="#e56d6d" />
+                        
+                        <!-- Pointers for distortions -->
+                        <text x="18" y="27" fill="#e56d6d" font-size="3" font-family="var(--font-sans)">巻き肩・猫背</text>
+                        <path d="M38 26 L43 26" stroke="#e56d6d" stroke-width="0.3" />
+                        
+                        <text x="18" y="52" fill="#e56d6d" font-size="3" font-family="var(--font-sans)">骨盤の傾き</text>
+                        <path d="M38 51 L48 50" stroke="#e56d6d" stroke-width="0.3" />
+                      </svg>
+                      <span class="c-comparison__label c-comparison__label--before">BEFORE</span>
+                    </div>
+
+                    <!-- Drag handle bar -->
+                    <div class="c-comparison__handle" id="js-comparison-handle">
+                      <div class="c-comparison__line-bar"></div>
+                      <div class="c-comparison__circle">
+                        <span class="arrow-l">‹</span>
+                        <span class="arrow-r">›</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Right: Text Description -->
+                <div class="p-home-comparison__contents js-iv u-fade">
+                  <h3 class="p-home-comparison__title f-display">
+                    Restore your natural <em>alignment</em>.
+                  </h3>
+                  <p class="p-home-comparison__subtitle-ja">骨格から整え、ブレない姿勢へ。</p>
+                  <div class="p-home-comparison__rule"></div>
+                  <p class="p-home-comparison__desc">
+                    日常のデスクワークやスマートフォンの操作によって、無意識のうちに身体の軸は歪み、猫背や巻き肩、骨盤の傾きを引き起こします。<br><br>
+                    ピラティスマシンのバネによる的確なアシストと抵抗は、インナーマッスルを呼び覚まし、骨盤や背骨を正しいアライメント（配置）へとリセットします。中心が定まることで、首こりや腰痛から解放され、しなやかで凛とした美しい姿勢へと導きます。
+                  </p>
+                  
+                  <div class="p-home-comparison__tip">
+                    <span class="p-home-comparison__tip-title">ドラッグで比較する</span>
+                    <p class="p-home-comparison__tip-text">写真中央のハンドルを左右にドラッグ（スマホではスワイプ）すると、ピラティスによる姿勢の変化をご確認いただけます。</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Features Section (p-home-brands) -->
+          <section class="p-home-brands" id="features">
+            <div class="section-meta js-iv">
+              <div class="section-label-stack">
+                <span class="section-label">FEATURES</span>
+                <small class="ja">特徴と理由</small>
+              </div>
+              <span class="section-num">003</span>
+            </div>
+
+            <div class="p-home-brands__in">
+              <ul class="p-home-brands__list">
+                <li class="p-home-brands__item js-plximg">
+                  <div class="p-home-brands__item-info">
+                    <span class="p-home-brands__item-num">01</span>
+                    <h3 class="p-home-brands__item-title f-display">Private Tatami <em>Serenity</em></h3>
+                    <small class="ja">凛とした完全個室空間</small>
+                  </div>
+                  <div class="p-home-brands__img-wrap">
+                    <div class="js-bg-img mask-img" data-d1x="/images/pilates_studio.png"></div>
+                  </div>
+                </li>
+                <li class="p-home-brands__item js-plximg">
+                  <div class="p-home-brands__img-wrap">
+                    <div class="js-bg-img mask-img" data-d1x="/images/pilates_hero.png"></div>
+                  </div>
+                  <div class="p-home-brands__item-info">
+                    <span class="p-home-brands__item-num">02</span>
+                    <h3 class="p-home-brands__item-title f-display">Pilates <em>Reformer</em> Core</h3>
+                    <small class="ja">本格マシンピラティス</small>
+                  </div>
+                </li>
+                <li class="p-home-brands__item js-plximg">
+                  <div class="p-home-brands__item-info">
+                    <span class="p-home-brands__item-num">03</span>
+                    <h3 class="p-home-brands__item-title f-display">Personalized <em>Lesson</em></h3>
+                    <small class="ja">マンツーマンの丁寧な指導</small>
+                  </div>
+                  <div class="p-home-brands__img-wrap">
+                    <div class="js-bg-img mask-img" data-d1x="/images/pilates_instructor.png"></div>
+                  </div>
+                </li>
+                <li class="p-home-brands__item js-plximg">
+                  <div class="p-home-brands__img-wrap">
+                    <div class="js-bg-img mask-img" data-d1x="/images/pilates_hero.png"></div>
+                  </div>
+                  <div class="p-home-brands__item-info">
+                    <span class="p-home-brands__item-num">04</span>
+                    <h3 class="p-home-brands__item-title f-display">Posture <em>Refinement</em></h3>
+                    <small class="ja">姿勢改善・インナーマッスル強化</small>
+                  </div>
+                </li>
+              </ul>
+              
+              <div class="c-box-center tx-c js-iv u-fade" style="margin-top: 80px;">
+                <a href="#flow" class="c-button">
+                  <div class="c-button__text">体験レッスンの流れ</div>
+                  <div class="c-button__icon">
+                    <svg class="i1" viewbox="0 0 12 12"><use xlink:href="#arrow" width="12" height="12" /></svg>
+                    <svg class="i2" viewbox="0 0 12 12"><use xlink:href="#arrow" width="12" height="12" /></svg>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </section>
+
+          <!-- Lesson Flow Section (c-flow) -->
+          <section class="c-flow" id="flow">
+            <div class="section-meta js-iv">
+              <div class="section-label-stack">
+                <span class="section-label">LESSON FLOW</span>
+                <small class="ja">体験レッスンの疑似体験</small>
+              </div>
+              <span class="section-num">003</span>
+            </div>
+
+            <div class="c-flow__wrapper hide-tb">
+              <!-- Left side (Top on mobile): Sticky Image Container -->
+              <div class="c-flow__sticky">
+                <div class="c-flow__frame">
+                  <div class="c-flow__images">
+                    <div class="c-flow__img-item is-active" data-step="1">
+                      <div class="js-bg-img" data-d1x="/images/pilates_instructor.png"></div>
+                      <span class="c-flow__img-tag">01. Counseling</span>
+                    </div>
+                    <div class="c-flow__img-item" data-step="2">
+                      <div class="js-bg-img" data-d1x="/images/pilates_hero.png"></div>
+                      <span class="c-flow__img-tag">02. Body Analysis</span>
+                    </div>
+                    <div class="c-flow__img-item" data-step="3">
+                      <div class="js-bg-img" data-d1x="/images/pilates_studio.png"></div>
+                      <span class="c-flow__img-tag">03. Machine Pilates</span>
+                    </div>
+                    <div class="c-flow__img-item" data-step="4">
+                      <div class="js-bg-img" data-d1x="/images/pilates_instructor.png"></div>
+                      <span class="c-flow__img-tag">04. Feedback</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right side (Bottom on mobile): Scrollable step cards -->
+              <div class="c-flow__scroll">
+                <div class="c-flow__step-card" data-step="1">
+                  <span class="c-flow__step-num">Step 01</span>
+                  <h3 class="c-flow__step-title f-display">ヒアリング & <em>Counseling</em></h3>
+                  <p class="c-flow__step-desc">
+                    お悩みや理想の身体（姿勢の改善、肩こり・腰痛の解消、引き締めたい部位など）について詳しくヒアリングします。ピラティスが初めての方でも丁寧にお答えしますのでご安心ください。
+                  </p>
+                </div>
+                <div class="c-flow__step-card" data-step="2">
+                  <span class="c-flow__step-num">Step 02</span>
+                  <h3 class="c-flow__step-title f-display">姿勢可動域 <em>Analysis</em></h3>
+                  <p class="c-flow__step-desc">
+                    現在のお身体の歪みや骨盤の傾き、関節 of 可動域などをチェック・分析します。普段の生活習慣から生じる歪みを可視化し、あなただけのレッスンプログラムを設計します。
+                  </p>
+                </div>
+                <div class="c-flow__step-card" data-step="3">
+                  <span class="c-flow__step-num">Step 03</span>
+                  <h3 class="c-flow__step-title f-display">マシン <em>Pilates</em></h3>
+                  <p class="c-flow__step-desc">
+                    専用マシン「リフォーマー」を使い、マンツーマンでのピラティス体験。マシンが運動をアシストするため、身体が硬い方や筋肉量に自信がない方でも的確にインナーマッスルを刺激できます。
+                  </p>
+                </div>
+                <div class="c-flow__step-card" data-step="4">
+                  <span class="c-flow__step-num">Step 04</span>
+                  <h3 class="c-flow__step-title f-display">フィードバック & <em>Plan</em></h3>
+                  <p class="c-flow__step-desc">
+                    レッスン後の身体の変化を実感いただき、インストラクターから日常の姿勢改善アドバイスを行います。また、目標に応じた継続プラン（体験当日入会で入会金無料）のご案内もいたします。
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Mobile viewport only: Vertical timeline with GSAP reveal -->
+            <div class="c-flow__mobile-vertical show-tb">
+              <div class="c-flow__vertical-list">
+                <div class="c-flow__vertical-item js-flow-item" data-step="1">
+                  <div class="c-flow__vertical-img">
+                    <div class="js-bg-img" data-d1x="/images/pilates_instructor.png"></div>
+                    <span class="c-flow__img-tag">01. Counseling</span>
+                  </div>
+                  <div class="c-flow__vertical-content">
+                    <span class="c-flow__step-num">Step 01</span>
+                    <h3 class="c-flow__step-title f-display">ヒアリング & <em>Counseling</em></h3>
+                    <p class="c-flow__step-desc">お悩みや理想の身体について詳しくヒアリングします。ピラティスが初めての方でも丁寧にお答えしますのでご安心ください。</p>
+                  </div>
+                </div>
+                <div class="c-flow__vertical-item js-flow-item" data-step="2">
+                  <div class="c-flow__vertical-img">
+                    <div class="js-bg-img" data-d1x="/images/pilates_hero.png"></div>
+                    <span class="c-flow__img-tag">02. Body Analysis</span>
+                  </div>
+                  <div class="c-flow__vertical-content">
+                    <span class="c-flow__step-num">Step 02</span>
+                    <h3 class="c-flow__step-title f-display">姿勢可動域 <em>Analysis</em></h3>
+                    <p class="c-flow__step-desc">現在のお身体の歪みや骨盤の傾き、関節の可動域などをチェック・分析し、あなただけのレッスンプログラムを設計します。</p>
+                  </div>
+                </div>
+                <div class="c-flow__vertical-item js-flow-item" data-step="3">
+                  <div class="c-flow__vertical-img">
+                    <div class="js-bg-img" data-d1x="/images/pilates_studio.png"></div>
+                    <span class="c-flow__img-tag">03. Machine Pilates</span>
+                  </div>
+                  <div class="c-flow__vertical-content">
+                    <span class="c-flow__step-num">Step 03</span>
+                    <h3 class="c-flow__step-title f-display">マシン <em>Pilates</em></h3>
+                    <p class="c-flow__step-desc">専用マシン「リフォーマー」を使い、マンツーマンでのピラティス体験。身体が硬い方でも的確にインナーマッスルを刺激できます。</p>
+                  </div>
+                </div>
+                <div class="c-flow__vertical-item js-flow-item" data-step="4">
+                  <div class="c-flow__vertical-img">
+                    <div class="js-bg-img" data-d1x="/images/pilates_instructor.png"></div>
+                    <span class="c-flow__img-tag">04. Feedback</span>
+                  </div>
+                  <div class="c-flow__vertical-content">
+                    <span class="c-flow__step-num">Step 04</span>
+                    <h3 class="c-flow__step-title f-display">フィードバック & <em>Plan</em></h3>
+                    <p class="c-flow__step-desc">レッスン後の身体の変化を実感いただき、インストラクターから日常の姿勢改善アドバイスと最適な継続プランをご案内します。</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Plan & Price Section (p-home-price) -->
+          <section class="p-home-price" id="price">
+            <div class="section-meta js-iv">
+              <div class="section-label-stack">
+                <span class="section-label">PLAN & PRICE</span>
+                <small class="ja">体験プラン料金</small>
+              </div>
+              <span class="section-num">004</span>
+            </div>
+
+            <div class="p-home-price__in">
+              <div class="p-home-price__card js-iv u-fade">
+                <div class="p-home-price__header">
+                  <span class="p-home-price__tag">初回限定体験キャンペーン</span>
+                  <h3 class="p-home-price__title f-display">Trial Machine <em>Pilates</em></h3>
+                  <p class="p-home-price__desc-ja">マンツーマン体験レッスン（カウンセリング含む75分）</p>
+                </div>
+                <div class="p-home-price__body">
+                  <div class="p-home-price__amount">
+                    <span class="original">通常 8,800円</span>
+                    <span class="arrow">→</span>
+                    <span class="discount">3,300<small>円 (税込)</small></span>
+                  </div>
+                  <div class="p-home-price__benefits">
+                    <h4 class="benefits-title">【体験当日ご入会特典】</h4>
+                    <ul class="benefits-list">
+                      <li><span>入会金（通常 11,000円）</span><strong>0円</strong></li>
+                      <li><span>事務手数料（通常 3,300円）</span><strong>0円</strong></li>
+                      <li><span>当日ご入会で体験料（3,300円）を全額キャッシュバック！</span></li>
+                    </ul>
+                  </div>
+                  <div class="p-home-price__action">
+                    <a href="#contact" class="c-button">
+                      <div class="c-button__text">体験レッスンを予約する</div>
+                      <div class="c-button__icon">
+                        <svg class="i1" viewbox="0 0 12 12"><use xlink:href="#arrow" width="12" height="12" /></svg>
+                        <svg class="i2" viewbox="0 0 12 12"><use xlink:href="#arrow" width="12" height="12" /></svg>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- FAQ & Reservation Form Section (p-home-news) -->
+          <section class="p-home-news" id="faq">
+            <div class="section-meta js-iv">
+              <div class="section-label-stack">
+                <span class="section-label">FAQ & CONTACT</span>
+                <small class="ja">よくある質問とご予約</small>
+              </div>
+              <span class="section-num">005</span>
+            </div>
+
+            <div class="p-home-news__in">
+              <div class="p-home-news__grid">
+                <!-- FAQ Left column -->
+                <div class="p-home-news__faq-wrap js-iv">
+                  <h3 class="f-display p-home-news__headline">Frequently Asked <em>Questions</em></h3>
+                  <p class="p-home-news__sub-ja">よくあるご質問</p>
+                  
+                  <ul class="p-home-news__latest">
+                    <li class="c-post js-accordion u-fade js-iv">
+                      <div class="c-border"></div>
+                      <div class="c-post__question">
+                        <span>Q. 運動経験がなく身体が硬いのですが大丈夫ですか？</span>
+                        <span class="c-post__icon">+</span>
+                      </div>
+                      <div class="c-post__answer">
+                        <div class="c-post__answer-inner">
+                          A. はい、マシンピラティス特有のバネ（スプリング）がお身体の動きを補助するため、身体が硬い方や運動が苦手な方こそ安全に、かつ的確に効果を実感していただけます。
+                        </div>
+                      </div>
+                    </li>
+                    <li class="c-post js-accordion u-fade js-iv">
+                      <div class="c-border"></div>
+                      <div class="c-post__question">
+                        <span>Q. 体験レッスンの持ち物は何ですか？</span>
+                        <span class="c-post__icon">+</span>
+                      </div>
+                      <div class="c-post__answer">
+                        <div class="c-post__answer-inner">
+                          A. 動きやすいトレーニングウェア、お飲み物、および靴下（足裏に滑り止めが付いたピラティス用ソックスを推奨）をお持ちください。更衣室も完備しております。
+                        </div>
+                      </div>
+                    </li>
+                    <li class="c-post js-accordion u-fade js-iv">
+                      <div class="c-border"></div>
+                      <div class="c-post__question">
+                        <span>Q. 何回くらいで効果を実感できますか？</span>
+                        <span class="c-post__icon">+</span>
+                      </div>
+                      <div class="c-post__answer">
+                        <div class="c-post__answer-inner">
+                          A. 個人差はありますが、10回ほどで姿勢の改善や体幹の安定を実感し、20〜30回で身体が本来の正しいアライメントを定着できるようになります。まずは週1回程度の継続をおすすめしています。
+                        </div>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+
+                <!-- Contact Right column -->
+                <div class="p-home-news__form-column js-iv u-fade">
+                  <div class="p-home-news__form-wrap" id="contact">
+                    <h3 class="f-display p-home-news__headline">Book a <em>Session</em></h3>
+                    <p class="p-home-news__sub-ja">体験予約・お問い合わせ</p>
+                    
+                    <form class="p-contact__form" id="js-contact-form">
+                      <div class="p-contact__field">
+                        <label class="p-contact__label">お名前 <span class="p-contact__required">必須</span></label>
+                        <input type="text" id="name" name="name" required placeholder="例：山田 花子">
+                      </div>
+                      <div class="p-contact__field">
+                        <label class="p-contact__label">メールアドレス <span class="p-contact__required">必須</span></label>
+                        <input type="email" id="email" name="email" required placeholder="example@email.com">
+                      </div>
+                      <div class="p-contact__field">
+                        <label class="p-contact__label">希望日時 <span class="p-contact__required">必須</span></label>
+                        <input type="datetime-local" id="date" name="date" required>
+                      </div>
+                      <div class="p-contact__field">
+                        <label class="p-contact__label">ご相談事項</label>
+                        <textarea id="message" name="message" rows="3" placeholder="お悩みなどをご記入ください"></textarea>
+                      </div>
+                      <div class="p-contact__submit">
+                        <button type="submit" class="c-button">
+                          <div class="c-button__text">体験予約を送信する</div>
+                          <div class="c-button__icon">
+                            <svg class="i1" viewbox="0 0 12 12"><use xlink:href="#arrow" width="12" height="12" /></svg>
+                            <svg class="i2" viewbox="0 0 12 12"><use xlink:href="#arrow" width="12" height="12" /></svg>
+                          </div>
+                        </button>
+                      </div>
+                    </form>
+                  </div>
+                </div>
+              </div>
+
+              <!-- LINE & Social Banner -->
+              <ul class="p-banner-area">
+                <li class="js-iv u-fade">
+                  <a href="https://line.me" target="_blank" rel="noopener noreferrer" class="c-banner">
+                    <div class="c-banner__line-btn">
+                      公式LINEから体験予約・相談する
+                    </div>
+                  </a>
+                </li>
+                <li class="js-iv u-fade">
+                  <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="c-banner">
+                    <div class="c-banner__ig-btn">
+                      透公式Instagramをフォローする
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- Footer (l-footer) with corrected responsive elements -->
+          <footer class="l-footer">
+            <div class="l-footer__inner">
+              <div class="l-footer__main">
+                <div class="l-footer__menus">
+                  <ul class="l-footer__site">
+                    <li class="l-footer__menu-name"><div class="f-display f-s">STUDIO MENU</div></li>
+                    <li><a href="#" class="js-iv u-animup-holder"><div class="u-animup-in">ホーム</div></a></li>
+                    <li><a href="#about" class="js-iv u-animup-holder"><div class="u-animup-in">透について</div></a></li>
+                    <li><a href="#features" class="js-iv u-animup-holder"><div class="u-animup-in">特徴と理由</div></a></li>
+                    <li><a href="#flow" class="js-iv u-animup-holder"><div class="u-animup-in">体験の流れ</div></a></li>
+                    <li><a href="#price" class="js-iv u-animup-holder"><div class="u-animup-in">体験プラン料金</div></a></li>
+                    <li><a href="#faq" class="js-iv u-animup-holder"><div class="u-animup-in">よくある質問</div></a></li>
+                  </ul>
+                  <ul class="l-footer__brands">
+                    <li class="l-footer__menu-name"><div class="f-display f-s">RESERVE</div></li>
+                    <li>
+                      <a href="#contact" class="js-iv u-animup-holder">
+                        <div class="u-animup-in u-flex u-middle u-gap05">
+                          体験予約フォーム
+                          <div class="c-link__icon"><svg class="i2" viewbox="0 0 12 12"><use xlink:href="#arrow" width="12" height="12" /></svg></div>
+                        </div>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="https://line.me" target="_blank" rel="noopener noreferrer" class="js-iv u-animup-holder">
+                        <div class="u-animup-in u-flex u-middle u-gap05">
+                          公式LINE予約
+                          <div class="c-link__icon"><svg class="i2" viewbox="0 0 12 12"><use xlink:href="#arrow" width="12" height="12" /></svg></div>
+                        </div>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="l-footer__logo js-iv">
+                  <div class="c-logo c-logo--white">
+                    <span class="c-logo__en">TOU</span>
+                    <span class="c-logo__ja">透</span>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="l-footer__sub f-xs">
+                <div class="c-border__deep js-iv"></div>
+                <div class="l-footer__sub-inner">
+                  <div class="l-footer__legals">
+                    <ul class="u-flex u-gap2">
+                      <li><a href="#" class="js-iv u-animup-holder"><div class="u-animup-in">プライバシーポリシー</div></a></li>
+                      <li><a href="#" class="js-iv u-animup-holder"><div class="u-animup-in">利用規約</div></a></li>
+                    </ul>
+                  </div>
+                  <div class="l-footer__socials">
+                    <ul class="u-flex u-gap1">
+                      <li>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="js-iv u-animup-holder">
+                          <div class="u-animup-in">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+                            </svg>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="https://line.me" target="_blank" rel="noopener noreferrer" class="js-iv u-animup-holder">
+                          <div class="u-animup-in">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                              <path d="M24 10.304c0-5.369-5.383-9.738-12-9.738S0 4.935 0 10.304c0 4.814 4.269 8.843 10.025 9.585.39.084.92.258 1.054.593.123.307.08.788-.04 1.13l-.478 2.868c-.144.869.664 1.433 1.348.955 1.5-1.05 7.925-4.664 10.822-7.838C23.167 15.656 24 13.111 24 10.304z"/>
+                            </svg>
+                          </div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div data-n="2" data-tb="4"></div>
+                <div class="tx-r js-iv u-animup-holder">
+                  <div class="u-animup-in">© 2026 TOU Pilates Studio. All Rights Reserved.</div>
+                </div>
+              </div>
+            </div>
+          </footer>
+        </main>
+      </div>
+    </div>
+
+    <!-- Page Loader (c-loader) with Split Panels and Progress Counter -->
+    <div id="js-loader" class="c-loader">
+      <div class="c-loader__panel c-loader__panel--top"></div>
+      <div class="c-loader__panel c-loader__panel--bottom"></div>
+      <svg class="c-loader__line" viewBox="0 0 200 2" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <line x1="0" y1="1" x2="200" y2="1" stroke="currentColor" stroke-width="1" stroke-dasharray="200" stroke-dashoffset="200"/>
+      </svg>
+      <div class="c-loader__counter">
+        <span id="js-loader-num">000</span>
+      </div>
+    </div>
+
+    <!-- Symbols SVG definitions (logos and icons from IMAYO symbols) -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="symbols" style="display: none;">
+      <!-- Arrow icon -->
+      <symbol id="arrow" viewBox="0 0 12 12">
+        <path d="M8.2,3.8c-1-1.1-1.4-2.4-1.4-2.4h-1.2s.3,1.6,1.5,3c.7.8,1.6,1.4,2.1,1.6-.5.3-1.4.8-2.1,1.6-1.2,1.4-1.5,3-1.5,3h1.2s.3-1.3,1.4-2.4c1.1-1.2,3-1.7,3-1.7v-1s-1.9-.5-3-1.7Z" fill="currentColor"/>
+        <path d="M9.9,5.4H.9v1.2h9v-1.2Z" fill="currentColor"/>
+      </symbol>
+    </svg>
+
+    <!-- AI Chatbot Widget -->
+    <div id="js-chatbot" class="c-chatbot">
+      <button id="js-chatbot-toggle" class="c-chatbot__toggle" aria-label="チャットボットを開く">
+        <span class="c-chatbot__toggle-icon">💬</span>
+        <span class="c-chatbot__toggle-badge">1</span>
+      </button>
+      <div id="js-chatbot-window" class="c-chatbot__window" aria-hidden="true">
+        <div class="c-chatbot__header">
+          <div class="c-chatbot__avatar">
+            <span>透</span>
+          </div>
+          <div class="c-chatbot__info">
+            <span class="c-chatbot__name">AI案内処 「透」</span>
+            <span class="c-chatbot__status">オンライン（自動応答）</span>
+          </div>
+          <button id="js-chatbot-close" class="c-chatbot__close" aria-label="チャットボットを閉じる">✕</button>
+        </div>
+        <div id="js-chatbot-messages" class="c-chatbot__messages">
+          <div class="c-chatbot__msg c-chatbot__msg--bot">
+            <div class="c-chatbot__bubble">
+              いらっしゃいませ。<br>
+              和モダンマシンピラティススタジオ<br>
+              「透 - TOU -」へようこそ。<br><br>
+              体験レッスンやスタジオについて、ご不明な点はございますか？<br><br>
+              以下のよくある質問からお選びいただくか、下の入力欄にご自由に質問をご入力ください。
+            </div>
+          </div>
+          <!-- Inline initial menu choices -->
+          <div class="c-chatbot__msg c-chatbot__msg--bot js-initial-options">
+            <div class="c-chatbot__bubble" style="background-color: transparent; border: none; padding: 0; box-shadow: none;">
+              <div class="c-chatbot__inline-options">
+                <button class="c-chatbot__inline-opt" data-value="price">💵 料金について</button>
+                <button class="c-chatbot__inline-opt" data-value="hard">🧘 体の硬さについて</button>
+                <button class="c-chatbot__inline-opt" data-value="reserve">📆 予約方法について</button>
+                <button class="c-chatbot__inline-opt" data-value="tatami">🌾 畳の理由について</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Interactive Input Textbox Area -->
+        <form class="c-chatbot__input-form" id="js-chatbot-form">
+          <input type="text" id="js-chatbot-input" class="c-chatbot__input" placeholder="質問を入力してください..." autocomplete="off" required>
+          <button type="submit" class="c-chatbot__submit-btn" aria-label="送信">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+              <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
